@@ -1,0 +1,6 @@
+{
+  "name": "Helados Bon",
+  "description": "Aplicación web interactiva de Helados Bon: catálogo de sabores tropicales y clásicos, armador de barquillas, Club Bon y pedidos en línea.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

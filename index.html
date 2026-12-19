@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Helados Bon — Catálogo Interactivo y Pedidos</title>
+    <meta
+      name="description"
+      content="Aplicación web interactiva de Helados Bon: explora sabores tropicales y clásicos, arma tu barquilla personalizada, gestiona tu Club Bon y realiza pedidos."
+    />
+    <meta property="og:title" content="Helados Bon — Catálogo Interactivo y Pedidos" />
+    <meta
+      property="og:description"
+      content="Explora sabores artesanales dominicanos, arma tu barquilla a la medida y disfruta beneficios del Club Bon."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/estilos.css" />
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 antialiased min-h-screen flex flex-col selection:bg-[#C8102E]/15 selection:text-[#C8102E]">
+    <header id="encabezado-sitio" data-pagina="inicio" class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-zinc-200"></header>
+
+    <main class="flex-1 space-y-20">
+      <section class="bg-white border-b border-zinc-200">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 py-12 lg:py-20">
+          <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-stretch">
+            <div class="lg:col-span-6 flex flex-col justify-center space-y-6">
+              <p class="text-xs font-semibold tracking-wider uppercase text-[#C8102E]">
+                República Dominicana · Tradición desde 1972
+              </p>
+
+              <h1 class="font-display text-4xl sm:text-5xl font-bold tracking-tight text-zinc-900 leading-[1.1]">
+                Helados Bon: frescura artesanal caribeña en cada bola.
+              </h1>
+
+              <p class="text-base sm:text-lg text-zinc-600 leading-relaxed max-w-xl">
+                Aplicación web interactiva diseñada para consultar sabores disponibles,
+                personalizar barquillas en tiempo real, acumular puntos en Club Bon y
+                realizar pedidos rápidos a domicilio o en sucursal.
+              </p>
+
+              <div class="flex flex-wrap items-center gap-4 pt-2">
+                <a
+                  href="/html/catalogo.html"
+                  class="inline-flex items-center gap-2 px-6 py-3 min-h-[44px] bg-[#C8102E] hover:bg-[#A50D25] text-white text-sm font-semibold rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0"
+                >
+                  <span>Explorar catálogo y armar pedido</span>
+                  <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                  </svg>
+                </a>
+
+                <a
+                  href="/html/nosotros.html"
+                  class="inline-flex items-center px-5 py-3 min-h-[44px] bg-white hover:bg-zinc-100 text-zinc-900 border border-zinc-300 text-sm font-semibold rounded-lg transition-colors duration-150 whitespace-nowrap shrink-0"
+                >
+                  Conocer el proyecto
+                </a>
+              </div>
+            </div>
+
+            <div class="lg:col-span-6">
+              <div class="relative h-72 sm:h-96 lg:h-full min-h-[340px] rounded-xl overflow-hidden border border-zinc-200 bg-zinc-100">
+                <img
+                  src="/img/hero-helados-bon.jpg"
+                  alt="Barquilla artesanal de Helados Bon con bolas de fresa y macadamia junto a un tazón de sorbete de mango"
+                  referrerPolicy="no-referrer"
+                  class="w-full h-full object-cover"
+                />
+              </div>
+            </div>
+          </div>
+
+          <div class="mt-12 pt-8 border-t border-zinc-200 grid grid-cols-1 sm:grid-cols-3 gap-6">
+            <a
+              href="/html/catalogo.html?modo=armador"
+              class="group text-left p-5 rounded-xl bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 transition-colors block"
+            >
+              <div class="flex items-center justify-between mb-2">
+                <svg class="w-5 h-5 text-[#C8102E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="m7 11 4.08 10.35a1 1 0 0 0 1.84 0L17 11" />
+                  <path d="M17 7A5 5 0 0 0 7 7" />
+                  <path d="M17 7a2 2 0 0 1 0 4H7a2 2 0 0 1 0-4" />
+                </svg>
+                <svg class="w-4 h-4 text-zinc-400 group-hover:text-zinc-900 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </div>
+              <h2 class="font-sans text-base font-semibold text-zinc-900">
+                Armador de Barquillas
+              </h2>
+              <p class="text-sm text-zinc-600 mt-1">
+                Combina hasta 3 sabores, elige tu envase, sirope y topping con cálculo al instante.
+              </p>
+            </a>
+
+            <a
+              href="/html/club-bon.html"
+              class="group text-left p-5 rounded-xl bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 transition-colors block"
+            >
+              <div class="flex items-center justify-between mb-2">
+                <svg class="w-5 h-5 text-[#C8102E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" />
+                  <circle cx="9" cy="7" r="4" />
+                  <polyline points="16 11 18 13 22 9" />
+                </svg>
+                <svg class="w-4 h-4 text-zinc-400 group-hover:text-zinc-900 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </div>
+              <h2 class="font-sans text-base font-semibold text-zinc-900">
+                Registro Club Bon
+              </h2>
+              <p class="text-sm text-zinc-600 mt-1">
+                Crea tu cuenta, consulta tu historial de pedidos y acumula puntos con cada compra.
+              </p>
+            </a>
+
+            <a
+              href="/html/contacto.html"
+              class="group text-left p-5 rounded-xl bg-zinc-50 hover:bg-zinc-100 border border-zinc-200 transition-colors block"
+            >
+              <div class="flex items-center justify-between mb-2">
+                <svg class="w-5 h-5 text-[#C8102E]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z" />
+                  <circle cx="12" cy="10" r="3" />
+                </svg>
+                <svg class="w-4 h-4 text-zinc-400 group-hover:text-zinc-900 transition-colors" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </div>
+              <h2 class="font-sans text-base font-semibold text-zinc-900">
+                Sucursales y Atención
+              </h2>
+              <p className="text-sm text-zinc-600 mt-1">
+                Ubica nuestras heladerías en el país o envía consultas para eventos y servicio.
+              </p>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <section class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+          <div>
+            <p class="text-xs font-semibold uppercase tracking-wider text-zinc-500">
+              Selección de la casa
+            </p>
+            <h2 class="font-display text-3xl font-bold text-zinc-900 mt-1">
+              Sabores favoritos de temporada
+            </h2>
+          </div>
+          <a
+            href="/html/catalogo.html"
+            class="text-sm font-semibold text-[#C8102E] hover:text-[#A50D25] inline-flex items-center gap-1.5 whitespace-nowrap shrink-0"
+          >
+            <span>Ver catálogo completo</span>
+            <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+            </svg>
+          </a>
+        </div>
+
+        <div id="sabores-destacados-inicio" class="grid grid-cols-1 md:grid-cols-3 gap-8"></div>
+      </section>
+
+      <section class="max-w-6xl mx-auto px-4 sm:px-6">
+        <div class="bg-white border border-zinc-200 rounded-xl p-8 sm:p-10 grid grid-cols-1 md:grid-cols-4 gap-8">
+          <div class="md:col-span-2 space-y-2">
+            <h2 class="font-display text-2xl font-bold text-zinc-900">
+              Hechos con fruta real del campo dominicano
+            </h2>
+            <p class="text-sm text-zinc-600 leading-relaxed">
+              Trabajamos con cosechas de fresas en Constanza, mangos de Baní y cacao fino
+              del nordeste para garantizar frescura y textura cremosa en cada presentación.
+            </p>
+          </div>
+          <div class="space-y-1">
+            <p class="font-display text-3xl font-bold text-[#C8102E] tabular-nums">
+              +50 años
+            </p>
+            <p class="text-sm text-zinc-600">
+              Endulzando familias dominicanas desde 1972.
+            </p>
+          </div>
+          <div class="space-y-1">
+            <p class="font-display text-3xl font-bold text-zinc-900 tabular-nums">
+              RD$ 800
+            </p>
+            <p class="text-sm text-zinc-600">
+              Envío gratis a domicilio en pedidos desde este monto.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer id="pie-sitio" class="bg-zinc-900 text-zinc-300 border-t border-zinc-800 mt-20"></footer>
+
+    <div id="contenedor-modal-detalle"></div>
+    <div id="contenedor-cajon-pedido"></div>
+    <div id="contenedor-toast"></div>
+
+    <script type="module" src="/js/inicio.js"></script>
+  </body>
+</html>

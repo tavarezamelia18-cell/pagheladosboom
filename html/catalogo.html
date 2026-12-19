@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Catálogo y Armador — Helados Bon</title>
+    <meta
+      name="description"
+      content="Explora el catálogo completo de sabores Helados Bon, filtra por categoría o arma tu barquilla personalizada."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/css/estilos.css" />
+  </head>
+  <body class="bg-zinc-50 text-zinc-900 antialiased min-h-screen flex flex-col selection:bg-[#C8102E]/15 selection:text-[#C8102E]">
+    <header id="encabezado-sitio" data-pagina="catalogo" class="sticky top-0 z-40 bg-white/95 backdrop-blur-sm border-b border-zinc-200"></header>
+
+    <main class="flex-1 max-w-6xl w-full mx-auto px-4 sm:px-6 py-10 space-y-10">
+      <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 border-b border-zinc-200 pb-6">
+        <div class="space-y-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-[#C8102E]">
+            Funcionalidad principal
+          </p>
+          <h1 class="font-display text-3xl sm:text-4xl font-bold text-zinc-900">
+            Menú de Helados Bon y Armador
+          </h1>
+          <p class="text-sm sm:text-base text-zinc-600 max-w-2xl">
+            Explora nuestros sabores por categoría, consulta ingredientes y alérgenos o
+            arma tu barquilla personalizada con cálculo inmediato en pesos dominicanos.
+          </p>
+        </div>
+
+        <div
+          class="inline-flex p-1 bg-zinc-200/70 rounded-lg self-start md:self-auto shrink-0"
+          role="tablist"
+          aria-label="Modo de catálogo"
+        >
+          <button
+            id="tab-modo-catalogo"
+            type="button"
+            role="tab"
+            aria-selected="true"
+            class="px-4 py-2 min-h-[40px] text-sm font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer bg-white text-zinc-900 shadow-xs"
+          >
+            Catálogo de Sabores
+          </button>
+          <button
+            id="tab-modo-armador"
+            type="button"
+            role="tab"
+            aria-selected="false"
+            class="px-4 py-2 min-h-[40px] text-sm font-semibold rounded-md transition-colors whitespace-nowrap shrink-0 cursor-pointer text-zinc-600 hover:text-zinc-900"
+          >
+            Armar mi Barquilla
+          </button>
+        </div>
+      </div>
+
+      <section id="vista-catalogo" class="space-y-8"></section>
+      <section id="vista-armador" class="hidden"></section>
+    </main>
+
+    <footer id="pie-sitio" class="bg-zinc-900 text-zinc-300 border-t border-zinc-800 mt-20"></footer>
+
+    <div id="contenedor-modal-detalle"></div>
+    <div id="contenedor-cajon-pedido"></div>
+    <div id="contenedor-toast"></div>
+
+    <script type="module" src="/js/catalogo.js"></script>
+  </body>
+</html>
